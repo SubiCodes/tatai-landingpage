@@ -51,16 +51,14 @@ export default function LandingPage() {
             Download App
           </a>
 
-          <p className="text-xs sm:text-sm lg:text-base text-gray-500 px-2">
+          <p className="text-xs sm:text-sm lg:text-base text-gray-500 px-2 flex flex-col">
             Or visit{' '}
             <a
-              href="https://expo.dev/accounts/subicodes/projects/tatai-home-assistant/builds/7a8c9caa-da29-4529-85d6-4ea45c99eb92?fbclid=IwY2xjawMiaN1leHRuA2FlbQIxMQABHvoznrS6VAiT925NJ9mHH9XL7Z0MYTcxdkFpQUgSsp5ccrnVI-oZzNiccqLE_aem_dTY7LDphFKd9-otCBmRLbg/7a8c9caa-da29-4529-85d6-4ea45c99eb92"
+              href="https://github.com/SubiCodes/tatai-landingpage/releases/download/apk/tataihomeassistant.apk"
               className="text-blue-600 hover:text-blue-800 font-medium underline decoration-2 underline-offset-2 hover:decoration-blue-800 transition-colors inline-block max-w-full"
               title="https://expo.dev/accounts/subicodes/projects/tatai-home-assistant/builds/7a8c9caa-da29-4529-85d6-4ea45c99eb92?fbclid=IwY2xjawMiaN1leHRuA2FlbQIxMQABHvoznrS6VAiT925NJ9mHH9XL7Z0MYTcxdkFpQUgSsp5ccrnVI-oZzNiccqLE_aem_dTY7LDphFKd9-otCBmRLbg/7a8c9caa-da29-4529-85d6-4ea45c99eb92"
             >
-              <span className="sm:hidden">expo.dev/...tatai-home-assistant</span>
-              <span className="hidden sm:inline lg:hidden">expo.dev/accounts/subicodes/...tatai-home-assistant</span>
-              <span className="hidden lg:inline">expo.dev/accounts/subicodes/projects/tatai-home-assistant</span>
+              <span className="">https://github.com/download/apk/tataihomeassistant.apk</span>
             </a>
           </p>
         </div>
