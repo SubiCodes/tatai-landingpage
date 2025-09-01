@@ -43,7 +43,7 @@ export default function LandingPage() {
         {/* Installation Link */}
         <div className="space-y-3 sm:space-y-4">
           <a
-            href="/"
+            href="https://github.com/SubiCodes/tatai-landingpage/releases/download/apk/tataihomeassistant.apk"
             download
             className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold py-3 sm:py-4 lg:py-5 px-4 sm:px-6 rounded-lg sm:rounded-xl hover:from-blue-700 hover:to-purple-700 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105 flex items-center justify-center gap-2 sm:gap-3 text-sm sm:text-base lg:text-lg"
           >
